@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Achiziții SG</title>
+<meta name="theme-color" content="#4b1d7a"><meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Achiziții SG">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>html,body{margin:0;height:100%;background:#f4f2f7;font:16px system-ui,sans-serif}iframe{border:0;width:100%;height:100%;display:block}p{padding:24px}</style>
+</head><body>
+<script>
+const LINK = 'https://script.google.com/macros/s/AKfycbyf-Cqw5XE22M52I6YCKozVIzBTTsSCnCgBchbwXBwt9syjdndtQI9S3jv8JlINzKRVcA/exec';
+if (LINK.startsWith('https://script.google.com/')) {
+  const f = document.createElement('iframe'); f.src = LINK; f.title = 'Achiziții angajați'; f.allow = 'clipboard-write'; document.body.append(f);
+} else document.body.innerHTML = '<p>Lipsește linkul aplicației din index.html.</p>';
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script></body></html>
